@@ -18,6 +18,11 @@ app.use("/api/transactions", transactionRoutes);
 app.use("/api/alerts", alertRoutes);
 app.use("/api/ask-ai", aiRoutes);
 
+console.log(
+  "GROQ_API_KEY exists:",
+  !!process.env.GROQ_API_KEY
+);
+
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
