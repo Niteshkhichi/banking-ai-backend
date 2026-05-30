@@ -2,8 +2,11 @@ const express = require("express");
 const router = express.Router();
 
 const {
- getTransactions
+  getAllTransactions,
+  getTransactions,
 } = require("../controllers/transactionController");
+
+router.get("/", getAllTransactions);
 
 router.get("/:id", getTransactions);
 
