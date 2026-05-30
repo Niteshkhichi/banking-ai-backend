@@ -2,8 +2,11 @@ const express = require("express");
 const router = express.Router();
 
 const {
- getCustomer
+  getCustomers,
+  getCustomer,
 } = require("../controllers/customerController");
+
+router.get("/", getCustomers);
 
 router.get("/:id", getCustomer);
 
